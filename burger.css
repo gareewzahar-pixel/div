@@ -1,0 +1,14 @@
+.game {
+    width: 300px;
+    height: 300px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.opisanie {
+    width: 400px;
+    height: 300px;
+    display: inline-block;
+    vertical-align: top;
+    overflow: auto;
+}
