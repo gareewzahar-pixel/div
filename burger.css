@@ -3,6 +3,10 @@
     height: 300px;
     display: inline-block;
     vertical-align: top;
+    border-radius: 10%;
+    .dd {
+       border-radius: 10%; 
+    }
 }
 
 .opisanie {
@@ -11,4 +15,18 @@
     display: inline-block;
     vertical-align: top;
     overflow: auto;
+    padding-left: 30px;
+    padding-right: 20px;
+}
+
+.fairy-title {
+  display: inline-block;
+  padding: 20px 40px;
+  font-family: "Georgia", serif;
+  font-size: 42px;
+  color: #5a0f0f;
+  border: 4px solid #8b0000;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #fff3d6, #f5d7a1);
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
 }
